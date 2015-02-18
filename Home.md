@@ -1,5 +1,5 @@
 #Welcome to my LaTeX repository wiki!
 
-In this wiki, I will write some tutorials to make accessible what's powerful or funny (or whatever I find useful ;-) ).
+In this wiki, I will try to write tutorials to make accessible what's powerful and/or funny.
 
 **Enjoy!**
